@@ -29,12 +29,11 @@ You can find further information about the PPPM and its software, the p3j, here:
 
 (3) Homepage: 
 
-
 Below you can find the instructions to install the p3j, a prototype software of the PPPM for Java:
 
-(1)
+== [[Installation]] ==
 
-  
+=== Contributions ===
 
 Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
 
