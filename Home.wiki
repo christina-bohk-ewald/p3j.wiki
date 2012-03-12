@@ -1,4 +1,6 @@
-== PPPM!!! ==
+== Welcome to the Probabilistic Population Projection Model (PPPM) for Java==
+
+The PPPM is a model that you can use to project a population by single age and sex probabilistically. 
 
 Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
 
