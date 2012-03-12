@@ -21,13 +21,16 @@ In order to benefit from experience of scientific and practical users of populat
 We plan to upload an example for a projection with the PPPM or p3j soon.  
 
 
-You can find further information about the PPPM and its software, the p3j, in 
+You can find further information about the PPPM and its software, the p3j, here:
+
 (1) the Ph.D. thesis of Christina Bohk (that is forthcoming this year in the VS-Verlag)  
+
 (2) the paper: WSC 2009
+
 (3) Homepage: 
 
 
-Below you can find the instructions to install the p3j, prototype software of the PPPM for Java:
+Below you can find the instructions to install the p3j, a prototype software of the PPPM for Java:
 
 (1)
 
