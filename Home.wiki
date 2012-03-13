@@ -26,7 +26,7 @@ See the [[Feature Overview]] for details.
 
 == Usage ==
 
-To start the software, execute {{{p3.bat}}} (if you are using MS Windows) or {{{p3j.sh}}} if you are using Linux. 
+To start the software, execute {{{p3j.bat}}} (if you are using MS Windows) or {{{p3j.sh}}} if you are using Linux. 
 
 See [[How to conduct a projection]] for a detailed walkthrough.
 
