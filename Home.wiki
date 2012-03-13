@@ -18,7 +18,9 @@ The PPPM has several distinctive features:
 
 == [[How to conduct a projection with the PPPM or p3j]] ==
 
-When you have successfully installed the p3j (please follow the installation instructions below), you start the p3j with a double click on ... .
+First of all, let us clarify why we use the terms PPPM and p3j. The PPPM is the methodological  projection model, and the p3j is its implemented prototype software.
+
+When you have successfully installed the p3j (please follow therefor the instructions in the section //Installation// below), you start the p3j with a double click on ... .
 
 To set up a new projection, you click in the menu on //File/New projection//.
 
@@ -26,11 +28,13 @@ Screenshot New projection
 
 In the pop-up dialog box //Define New Projection// you have to enter a name for the new projection (for identification in the database), and you have to determine the number of years for the projection horizon, the number of descendant generations you want to consider for the immigrants and emigrants, and the number of single age classes. For instance, if you want to project a population from age zero to age 95+, you have a total of 96 single age classes.
 
-In a next step, you have to enter assumtions for mortality, fertility, and migration for each subpopulation. If you want to set correlations among certain assumptions, you have to determine respective //Settypes// first. A Settype comprises model parameters for whom you expect plausible combinations (in a projection trial). For instance, if you expect similar mortality over all subpopulations, then you should create a Settype Mortality that comprises all mortality model parameters, i. e. //survivors at age x// and //survival probability in the open-end age class// for each subpopulation.      
+In a next step, you change to the index page //Projection// on the left, where you can further edit your population projection. On the left, you can see a tree that clearly arranges all model parameters: For each subpopulation, you have to enter assumptions for mortality, respectively for the //survival probability in the open-end age class//, the //infant probability of dying//, and the //survivors at age x//. For fertility you have to enter assumptions for the //age-specific fertility rates// and for the //proportion of male live births//. Additionally, you have to enter assumptions for the //year-end population of the whole population in the jump-off year//, and you have to enter assumptions about the //total number of immigrants and emigrants//. Almost all assumptions are a data matrix with dimension //x// times //t// that contain expected future values over //x// ages and //t// years. Exceptions are model parameters whose assumptions are only for one single age class.  
+
+To enter assumtions for mortality, fertility, and migration for each subpopulation... If you want to set correlations among certain assumptions, you have to determine respective //Settypes// first. A Settype comprises model parameters for whom you expect plausible combinations (in a projection trial). For instance, if you expect similar mortality over all subpopulations, then you should create a Settype Mortality that comprises all mortality model parameters, i. e. //survivors at age x// and //survival probability in the open-end age class// for each subpopulation.      
 
 Screenshot Settypes
 
-To ensure similar mortality assumptions in each projection trial, you now have to create //Sets// for the Settype Mortality. For instance, a first Set could contain assumptions with only lower mortality, whereas a second Set could contain assumptions with only higher mortality for all subpopulations. To create a Set for the Settype Mortality, you mark the Settype in the tree on the left and you click on the button //New Set//.  
+To ensure similar mortality assumptions in each projection trial, you now have to create //Sets// for the Settype Mortality. For instance, a first Set could contain assumptions with only lower mortality, whereas a second Set could contain assumptions with only higher mortality for all subpopulations. To create a Set for the Settype Mortality, you mark the Settype in the tree on the left and you click on the button //New Set// on the right.  
 
 Screenshot Sets
 
