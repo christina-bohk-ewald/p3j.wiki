@@ -1,16 +1,16 @@
 == [[Welcome to the Probabilistic Population Projection Model (PPPM) for Java]] ==
 
-The PPPM is a model that you can use to project a population by single age and sex probabilistically. Probabilistic population projections allow you to catch and quantify projection uncertainty. In general, you need assumptions in mortality, fertility, and migration to project a population over a projection horizon of several years (or decades).
+The PPPM is a model that you can use to project a population by single age and sex probabilistically. Probabilistic population projections allow you to catch and quantify projection uncertainty. 
+
+In general, you need assumptions in mortality, fertility, and migration to project a population over a projection horizon of several years. Usually, the PPPM computes outcome density via Monte-Carlo simulation though other computational modes can be chosen as well.  
 
 The PPPM has several distinctive features:
 
-(1) You can project a population with separate assumptions in mortality, fertility, and migration for its subpopulations, i.e. the natives, the immigrants, the emigrants, and their descendant generations by single age and sex. 
+(1) You can project a population with separate assumptions in mortality, fertility, and migration for its subpopulations, i.e. the natives, the immigrants, the emigrants, and their descendant generations by single age and sex. This allows you to account for demographic heterogeneity; for instance, if there is empirical evidence that immigrants (who actually cross the border) have lower mortality than the natives (in the target population) (due to a healthy-migrant effect), you can easily model this in a projection with the PPPM. Moreover, you can model a successive adaption between lower mortality of direct immigrants and higher mortality of natives over several descendant generations. 
 
-(2) net migration
+(2) You can generate multiple assumptions in mortality, fertility, and migration for each subpopulation with any method you might seem best, and you can weigh these assumptions according to your expected likelihoods via subjective assignment of occurrence probabilities. This allows you to flexibly model your expectations regarding future development for all demographic components without restrictions like a formal (often normal) density. 
 
-(3) assumption
-
-(4) correlation
+(3) You can easily exclude implausible combinations of assumptions in a projection trial via Settypes and Sets. In a projection trial, one assumption in mortality, fertility, and migration is randomly chosen for each subpopulation. Regarding your expectations, there may be combinations of assumptions that are more or less likely, and there might be assumptions that are still plausible or even implausible. Implausible assumption combinations might deteriorate  projection outcome and you should exclude them. As your expectations regarding plausible combinations of assumptions might change, the PPPM offers a flexible mode via Settypes and Sets to model or organize them.     
 
 (5) projection outcome
 
