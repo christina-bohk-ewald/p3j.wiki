@@ -46,9 +46,15 @@ To enter a single (mortality) assumption for a certain subpopulation you mark it
 
 Screenshot New Assignment
 
-In the dialog box //General Information// on the right you can enter a name for this new assignment as well as your expected occurrence probability. The only constraint here is that the occurrence probabilities of all assumptions of a certain model parameter (in a Set) have to sum to one. If they fail to do so, the p3j accommodates them proportionally. Besides, you can determine the standard deviation. If your standard deviation deviates from zero, your assumption is representative, meaning that your assumed values can be stochastically changed when the assumption is randomly chosen in a projection trial. The scale of the employed stochastic (normal) variation is proportionate to your standard deviation value.
+In the dialog box //General Information// on the right you can enter a name for this new assignment as well as your expected occurrence probability. The only constraint here is that the occurrence probabilities of all assumptions of a certain model parameter (in a Set) have to sum to one. If they fail to do so, the p3j accommodates them proportionally. Besides, you can determine a standard deviation. If your standard deviation deviates from zero, your assumption is representative, meaning that your assumed values can be stochastically changed when the assumption is randomly chosen in a projection trial. The scale of the employed stochastic (normal) variation is proportionate to your standard deviation value.
 
-In the dialog box //Summary// on the right you can enter your concrete assumption values in the index page //Data// over age //x// and time //t//. You can check your entry quickly with a graphical visualization of your assumed values in the index page //Plot//.
+In the dialog box //Summary// on the right you can enter your concrete assumption values in the index page //Data// over age //x// and time //t//. You can check your entry quickly with a graphical visualization of your assumed values in the index page //Plot//. 
+
+To save all your information regarding a new assignment you have to finally click on the button //Apply// on the right.
+
+When you have entered all assumptions you have to determine the number of trials to be conducted as well as the number of parallel threads to use for execution in the dialog box //Edit Execution Preferences// that pop-ups when you click on //File/Execution Preferences...// in the menu. You can also determine the computational mode, i. e. a Monte-Carlo simulation or a (quasi-)exhaustive mode, there.
+
+No you can start your population projection via a click on the button //Run// identifiable through the wight arrow on the green background in the top left of the graphical user interface.  
 
 
  
