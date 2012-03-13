@@ -63,9 +63,9 @@ Here you can find all results ordered by trial number.
 
 To store fundamental results in a folder on your computer, you have to mark //Overall Results// in the tree on the left and you have to click on the button //Export Data// on the right. This folder will contain basic output quantities like the year-end and the year-mid population counts by single age for each subpopulation in a //comma separated value// file, in subfolders ordered by projection trial number.     
  
-To store already summarized projection outcome in a clear and user-friendly format in a folder on your computer you have to mark //Overall Results// in the tree on the left and you have to click on the button //Aggregate Data// on the right. This folder will contain output densities for multiple output quantities that aggregate results over all projection trials. For instance, you can find the year-end population of the male natives for several quantiles. Next to year-end and year-mid population counts you will also find additional quantities like the Old Age Dependency Ratio. All data are written in //comma separated value// files so that you can easy load them in any software tool you prefer for data analysis. 
+To store already summarized projection outcome in a clear and user-friendly format in a folder on your computer you have to mark //Overall Results// in the tree on the left and you have to click on the button //Aggregate Data// on the right. This folder will contain output densities for multiple output quantities that aggregate results over all projection trials. For instance, you can find the year-end population of the male natives for several quantiles. Next to year-end and year-mid population counts you will also find additional quantities like the Old Age Dependency Ratio. All data are written in //comma separated value// files so that you can easily load them in any software tool you prefer for data analysis. 
 
-All that remains for us to say is: Enjoy the PPPM as well as the p3j when conducting probabilistic population projections. And please fell free to contact us when you have any questions.
+All that remains for us to say now is: Enjoy the PPPM as well as the p3j when conducting probabilistic population projections, and please fell free to contact us when you have any questions.
 
 For your information: We plan to upload an example for a projection with the PPPM or p3j soon.  
 
@@ -79,7 +79,7 @@ You can find further information about the PPPM and its software, the p3j, here:
 
 (3) Homepage: http://www.wiwiuni-rostock.de/soziologie/demographie/mitarbeiter/wissenschaftliche-mitarbeiter/dr-christina-bohk/
 
-In case that you employ the PPPM or p3j to conduct a population projection, please quote these
+In case that you employ the PPPM or p3j to conduct a population projection, please quote the
 literature sources above. 
 
 == [[Installation]] ==
