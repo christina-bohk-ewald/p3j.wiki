@@ -40,7 +40,7 @@ To ensure similar mortality assumptions in each projection trial, you also have 
 
 Screenshot Sets
 
-In the pop-up dialog box //Create New Set// you enter a name for the Set and you have to assign an occurrence probability for this Set. For instance, if you expect that the first Set with only lower mortality is more likely than the second Set with only higher mortality, you can assign a higher occurrence probability to the first Set. The only constraint here is that the occurrence probabilities of all Sets of a certain Settype have to sum to one. If they fail to do so, the p3j accommodates them proportionally.
+In the pop-up dialog box //Create New Set// you enter a name for the Set and you have to assign an occurrence probability to this Set. For instance, if you expect that the first Set with only lower mortality is more likely than the second Set with only higher mortality, you can assign a higher occurrence probability to the first Set. The only constraint here is that the occurrence probabilities of all Sets of a certain Settype have to sum to one. If they fail to do so, the p3j accommodates them proportionally.
 
 To enter a single (mortality) assumption for a certain subpopulation you mark it in the tree on the left and then you click on the button //New Assignment//.
 
