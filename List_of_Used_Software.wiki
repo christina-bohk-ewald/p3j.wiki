@@ -3,11 +3,11 @@
 The software is based on the open-source modeling and simulation framework [[http://jamesii.org|JAMES II]], which is available under a custom open-source license. 
 
 Matrix calculations are provided by [[http://acs.lbl.gov/software/colt|Colt]], a free Java library developed at CERN. 
-Colt relies on [[http://gee.cs.oswego.edu/dl|concurrency utilities]] which are in the public domain (see libs/licenses/concurrent).
+Colt relies on [[http://gee.cs.oswego.edu/dl|concurrency utilities]] which are in the public domain.
 
 The JGrid component of [[http://jeppers.sourceforge.net|Jeppers]], which provides a tabular grid for data input in the GUI, is available under a LGPL 2.1 license. 
 
-[[http://www.jgoodies.com|JGoodies Forms and JGoodies Looks]] are used to layout form elements in the GUI and adapt the overall Look&Feel. They are available under a BSD license (see libs/licenses/jgoodies).
+[[http://www.jgoodies.com|JGoodies Forms and JGoodies Looks]] are used to layout form elements in the GUI and adapt the overall Look&Feel. They are available under a BSD license.
 
 [[http://code.google.com/p/jmathplot|JMathPlot]] is used to show data plots. It is available under a BSD license.
 
@@ -25,9 +25,9 @@ Hibernate relies on the following software packages, which we distribute as well
 * the [[http://asm.ow2.org|asm bytecode analysis and manipulation framework]], available under a BSD license
 
 To allow an easy installation of the software, we also re-distribute two [[http://www.oracle.com/technetwork/java/javase/jdbc|JDBC]] drivers that we tested to work with the P3J:
-* the [[http://dev.mysql.com/downloads/connector/j|MySQL connector for Java]], available under a GPL license (see here for details: http://www.mysql.com/about/legal/licensing/foss-exception/, and libs/licenses/mysql_conn)
+* the [[http://dev.mysql.com/downloads/connector/j|MySQL connector for Java]], available under a GPL license (more details here: http://www.mysql.com/about/legal/licensing/foss-exception)
 * [[http://hsqldb.org|HyperSQL]], available under a custom open-source license
 
 The icons used are from the [[http://www.eclipse.org|Eclipse project]] and are licensed under the Eclipse Public License.
 
-More details can be found in the file {{{NOTICE.txt}}} in the {{{release_files}}} directory of the repository.
+More details can be found in the file {{{NOTICE.txt}}} in the {{{release_files}}} directory of the repository. The licenses of the used software packages can be found at {{{release_files/libs/licenses}}} in the repository, or at {{{libs/licenses}}} in the release.
