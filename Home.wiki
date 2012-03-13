@@ -12,9 +12,9 @@ In general, you need assumptions in mortality, fertility, and migration to proje
 
 * **Exclude implausible combinations of assumptions** in a projection trial via Settypes and Sets
 
-* Powerful output analysis and reporting
+* Powerful **output analysis and reporting**
 
-* Open Source (Apache 2.0 License)
+* **Free to use and adapt**, as it is licensed under the [[http://www.apache.org/licenses/LICENSE-2.0.html|Apache 2.0 License]
 
 See the [[Feature Overview]] for details.
 
