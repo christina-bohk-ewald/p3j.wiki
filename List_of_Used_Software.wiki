@@ -20,7 +20,7 @@ Hibernate relies on the following software packages, which we distribute as well
 * the collections and logging libraries from [[http://commons.apache.org|Apache commons]], both available under Apache 2.0 License
 * [[http://dom4j.sourceforge.net|dom4j]], an open source library available under a custom license
 * the [[http://java.sun.com/products/jta|Java transaction API (JTA) specification]], available under a custom open-source license
-* [[http://www.ehcache.org|ehcache]], available under Apache 2.0 license (see libs/licenses/ehcache)
+* [[http://www.ehcache.org|ehcache]], available under Apache 2.0 license
 * the [[http://cglib.sourceforge.net|code generator library]] (cglib), available under Apache 1.1 license
 * the [[http://asm.ow2.org|asm bytecode analysis and manipulation framework]], available under a BSD license
 
@@ -30,4 +30,4 @@ To allow an easy installation of the software, we also re-distribute two [[http:
 
 The icons used are from the [[http://www.eclipse.org|Eclipse project]] and are licensed under the Eclipse Public License.
 
-More details can be found in the file {{{NOTICE.txt}}} in the {{{release_files}}} directory of the repository. The licenses of the used software packages can be found at {{{release_files/libs/licenses}}} in the repository, or at {{{libs/licenses}}} in the release.
+More details can be found in the file {{{NOTICE.txt}}} in the {{{release_files}}} directory of the repository. The licenses of the used software packages can be found at {{{release_files/libs/licenses}}} in the repository, or at {{{libs/licenses}}} in the released package.
