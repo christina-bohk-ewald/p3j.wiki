@@ -24,11 +24,23 @@ When you have successfully installed the p3j (please follow the installation ins
 
 To set up a new projection, you click in the menu on //File/New projection//.
 
-Screenshot (1)
+Screenshot New projection
 
 In the pop-up dialog box //Define New Projection// you have to enter a name for the new projection (for identification in the database), and you have to determine the number of years for the projection horizon, the number of descendant generations you want to consider for the immigrants and emigrants, and the number of single age classes. For instance, if you want to project a population from age zero to age 95+, you have a total of 96 single age classes.
 
 In a next step, you have to enter assumtions for mortality, fertility, and migration for each subpopulation. If you want to set correlations among certain assumptions, you have to determine respective //Settypes// first. A Settype comprises model parameters for whom you expect plausible combinations (in a projection trial). For instance, if you expect similar mortality over all subpopulations, then you should create a Settype Mortality that comprises all mortality model parameters, i. e. //survivors at age x// and //survival probability in the open-end age class// for each subpopulation.      
+
+Screenshot Settypes
+
+To ensure similar mortality assumptions in each projection trial, you now have to create //Sets// for the Settype Mortality. For instance, a first Set could contain assumptions with only lower mortality, whereas a second Set could contain assumptions with only higher mortality for all subpopulations. To create a Set for the Settype Mortality, you mark the Settype in the tree on the left and you click on the button //New Set//.  
+
+Screenshot Sets
+
+In the pop-up dialog box //Create New Set// you enter a name for the Set and you have to assign an occurrence probability for this Set. For instance, if you expect that the Set 1 with  lower mortality is more likely than the Set 2 with higher mortality, you can assign a higher occurrence probability to the first Set. The only constraint here is that the occurrence probabilities of all Sets of a certain Settype have to sum to one.
+
+To enter a single assumption mortality assumption for a subpopulation 
+To 
+
 
 We plan to upload an example for a projection with the PPPM or p3j soon.  
 
