@@ -1,9 +1,5 @@
 = How to conduct a projection =
 
-First of all, let us clarify why we use the terms PPPM and p3j. The PPPM is the methodological  projection model, and the p3j is its implemented prototype software.
-
-When you have successfully installed the p3j (please follow therefor the instructions in the section [[Installation]]), you start the p3j with a double click on ... .
-
 To set up a new projection, you click in the menu on //File/New projection//.
 
 Screenshot New projection
