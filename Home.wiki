@@ -63,7 +63,7 @@ Here you can find all results ordered by trial.
 
 To store fundamental results in a folder on your computer, you have to mark //Overall Results// in the tree on the left and you have to click on the button //Export Data// on the right. This folder will contain basic output quantities like the year-end and the year-mid population counts by single age for each subpopulation in a //comma separated value// file, in subfolders ordered by projection trial number.     
  
-
+To store projection outcome in a clear and user-friendly format in a folder on your computer you have to mark //Overall Results// in the tree on the left and click on the button //Aggregate Data// on the right. This folder will contain output densities for multiple output quantities that aggregate results over all projection trials. Next to year-end and the year-mid population counts by single age for each subpopulation you will also find additional quantities like the Old Age Dependency Ratio. All data are written in //comma separated value// file so that you can easy load them in any tool you prefer for data analysis.     
 
 We plan to upload an example for a projection with the PPPM or p3j soon.  
 
