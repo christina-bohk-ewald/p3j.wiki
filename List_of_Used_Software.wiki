@@ -1,4 +1,6 @@
-The software is based on the open-source modeling and simulation framework [[http://jamesii.org|JAMES II](), which is available under a custom open-source license. 
+= List of Used Software =
+
+The software is based on the open-source modeling and simulation framework [[http://jamesii.org|JAMES II]], which is available under a custom open-source license. 
 
 Matrix calculations are provided by [[http://acs.lbl.gov/software/colt|Colt]], a free Java library developed at CERN. 
 Colt relies on [[http://gee.cs.oswego.edu/dl|concurrency utilities]] which are in the public domain (see libs/licenses/concurrent).
@@ -14,13 +16,13 @@ generate the result report files. It is available under a 'BSD-ish' license.
 
 [[http://www.hibernate.org|Hibernate]], an open-source O/R mapper for Java, is used to store both model data and results. It is available under an LGPL 2.1 license. 
 Hibernate relies on the following software packages, which we distribute as well (to allow an easy installation):
-	- the [[http://www.antlr.org|Antlr]] parser generator, which is in the public domain
-	- the collections and logging libraries from [[http://commons.apache.org|Apache commons]], both available under Apache 2.0 License
-	- [[http://dom4j.sourceforge.net|dom4j]], an open source library available under a custom license
-	- the [[http://java.sun.com/products/jta|Java transaction API (JTA) specification]], available under a custom open-source license
-	- [[http://www.ehcache.org|ehcache]], available under Apache 2.0 license (see libs/licenses/ehcache)
-	- the [[http://cglib.sourceforge.net|code generator library]] (cglib), available under Apache 1.1 license
-	- the [[http://asm.ow2.org|asm bytecode analysis and manipulation framework]], available under a BSD license
+* the [[http://www.antlr.org|Antlr]] parser generator, which is in the public domain
+* the collections and logging libraries from [[http://commons.apache.org|Apache commons]], both available under Apache 2.0 License
+* [[http://dom4j.sourceforge.net|dom4j]], an open source library available under a custom license
+* the [[http://java.sun.com/products/jta|Java transaction API (JTA) specification]], available under a custom open-source license
+* [[http://www.ehcache.org|ehcache]], available under Apache 2.0 license (see libs/licenses/ehcache)
+* the [[http://cglib.sourceforge.net|code generator library]] (cglib), available under Apache 1.1 license
+* the [[http://asm.ow2.org|asm bytecode analysis and manipulation framework]], available under a BSD license
 
 To allow an easy installation of the software, we also re-distribute two [[http://www.oracle.com/technetwork/java/javase/jdbc|JDBC]] drivers that we tested to work with P3J:
 
