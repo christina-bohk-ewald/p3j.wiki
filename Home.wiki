@@ -95,15 +95,13 @@ All that remains for us to say now is: Enjoy the PPPM as well as the p3j when co
 
 For your information: We plan to upload an example for a projection with the PPPM or p3j soon.  
 
-== Further Information & Citation ==
+== Further Information ==
 
 You can find further information about the PPPM and its implementation here:
 
-(1) Christina Bohk (2012): //Ein probabilistisches Bevölkerungsprognosemodell. Entwicklung und Anwendung für Deutschland//, Ph.D. thesis, VS-Verlag, (forthcoming)
+# Christina Bohk (2012): //Ein probabilistisches Bevölkerungsprognosemodell. Entwicklung und Anwendung für Deutschland//, Ph.D. thesis, VS-Verlag, (forthcoming)
+# Christina Bohk, Roland Ewald and Adelinde M. Uhrmacher (2009): //Probabilistic population projection with JAMES II//, Proceedings of the Winter Simulation Conference (freely accesible here: http://www.informs-sim.org/wsc09papers/193.pdf)
 
-(2) Christina Bohk, Roland Ewald and Adelinde M. Uhrmacher (2009): //Probabilistic population projection with JAMES II//, Proceedings of the Winter Simulation Conference
+For more informationen, contact the project lead: http://www.wiwiuni-rostock.de/soziologie/demographie/mitarbeiter/wissenschaftliche-mitarbeiter/dr-christina-bohk/
 
-(3) Homepage: http://www.wiwiuni-rostock.de/soziologie/demographie/mitarbeiter/wissenschaftliche-mitarbeiter/dr-christina-bohk/
-
-In case that you employ the PPPM or p3j to conduct a population projection, please quote the
-literature sources above. 
+In case you use the PPPM or the p3j to conduct a population projection, please cite on of the references given above. 
