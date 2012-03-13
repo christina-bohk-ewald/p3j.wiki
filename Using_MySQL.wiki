@@ -1,5 +1,7 @@
 = Using MySQL =
 
+The P3J has been thoroughly tested to work well with MySQL, even if relatively large population projections are conducted. We therefore recommend to configure the P3J to use MySQL, instead of using the default setup that relies on [[http://hsqldb.org|HyperSQL]]. As it is currently not possible to automatically convert projections stored in one kind of database to those stored in the other kind, we also recommend to make this transition as soon as you are 'seriously' using the P3J for larger projections.
+
 Do the following steps to use the P3J with MySQL:
 
 # Download and install the latest stable [[http://mysql.com|MySQL server]].
