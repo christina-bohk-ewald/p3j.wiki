@@ -56,16 +56,18 @@ When you have entered all assumptions you have to determine the number of trials
 
 Screenshot Execution Preferences
 
-No you can start your population projection via a click on the button //Run//, identifiable through the wight arrow on the green background, in the top left of the graphical user interface.  
+Now you can start your population projection via a click on the button //Run//, identifiable through the white arrow on the green background, in the top left of the graphical user interface.  
 
-When all projection trials have been executed, you can change to the index page //Results//.
-Here you can find all results ordered by trial.
+When all projection trials have been computed, you can change to the index page //Results//.
+Here you can find all results ordered by trial number.
 
 To store fundamental results in a folder on your computer, you have to mark //Overall Results// in the tree on the left and you have to click on the button //Export Data// on the right. This folder will contain basic output quantities like the year-end and the year-mid population counts by single age for each subpopulation in a //comma separated value// file, in subfolders ordered by projection trial number.     
  
-To store projection outcome in a clear and user-friendly format in a folder on your computer you have to mark //Overall Results// in the tree on the left and click on the button //Aggregate Data// on the right. This folder will contain output densities for multiple output quantities that aggregate results over all projection trials. Next to year-end and the year-mid population counts by single age for each subpopulation you will also find additional quantities like the Old Age Dependency Ratio. All data are written in //comma separated value// file so that you can easy load them in any tool you prefer for data analysis.     
+To store already summarized projection outcome in a clear and user-friendly format in a folder on your computer you have to mark //Overall Results// in the tree on the left and you have to click on the button //Aggregate Data// on the right. This folder will contain output densities for multiple output quantities that aggregate results over all projection trials. For instance, you can find the year-end population of the male natives for several quantiles. Next to year-end and year-mid population counts you will also find additional quantities like the Old Age Dependency Ratio. All data are written in //comma separated value// files so that you can easy load them in any software tool you prefer for data analysis. 
 
-We plan to upload an example for a projection with the PPPM or p3j soon.  
+All that remains for us to say is: Enjoy the PPPM as well as the p3j when conducting probabilistic population projections. And please fell free to contact us when you have any questions.
+
+For your information: We plan to upload an example for a projection with the PPPM or p3j soon.  
 
 == [[Further Information]] ==
 
