@@ -54,9 +54,14 @@ To save all your information regarding a new assignment you have to finally clic
 
 When you have entered all assumptions you have to determine the number of trials to be conducted as well as the number of parallel threads to use for execution in the dialog box //Edit Execution Preferences// that pop-ups when you click on //File/Execution Preferences...// in the menu. You can also determine the computational mode, i. e. a Monte-Carlo simulation or a (quasi-)exhaustive mode, there.
 
-No you can start your population projection via a click on the button //Run// identifiable through the wight arrow on the green background in the top left of the graphical user interface.  
+Screenshot Execution Preferences
 
+No you can start your population projection via a click on the button //Run//, identifiable through the wight arrow on the green background, in the top left of the graphical user interface.  
 
+When all projection trials have been executed, you can change to the index page //Results//.
+Here you can find all results ordered by trial.
+
+To store fundamental results in a folder on your computer, you have to mark //Overall Results// in the tree on the left and you have to click on the button //Export Data// on the right. This folder will contain basic output quantities like the year-end and the year-mid population counts by single age for each subpopulation in a //comma separated value// file, in subfolders ordered by projection trial number.     
  
 
 
