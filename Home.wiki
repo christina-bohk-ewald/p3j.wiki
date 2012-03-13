@@ -18,6 +18,10 @@ The PPPM has several distinctive features:
 
 In order to benefit from experience of scientific and practical users of population projections, we conduct the PPPM or p3j as open source project. We hope to initiate a lively dialogue about this theme, and to further refine the methodology and software together. 
 
+== [[How to conduct a projection with the PPPM or p3j]] ==
+
+When you have successfully installed the p3j (please follow the instructions for installation below), you start the p3j with a double click on ..., and  have set  a new  
+
 We plan to upload an example for a projection with the PPPM or p3j soon.  
 
 == [[Further Information]] ==
