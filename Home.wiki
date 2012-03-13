@@ -4,7 +4,7 @@ The PPPM is a model that you can use to project a population by single age and s
 
 The PPPM has several distinctive features:
 
-(1) You can project a population with separate assumptions in mortality, fertility, and migration for its subpopulations, i.e. the natives, the immigrants, the emigrants, and their descendant generations. 
+(1) You can project a population with separate assumptions in mortality, fertility, and migration for its subpopulations, i.e. the natives, the immigrants, the emigrants, and their descendant generations by single age and sex. 
 
 (2) net migration
 
