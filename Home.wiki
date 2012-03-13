@@ -1,8 +1,22 @@
-== [[Welcome to the Probabilistic Population Projection Model (PPPM) for Java]] ==
+=== Welcome to the Probabilistic Population Projection Model (PPPM) for Java ===
 
-The PPPM is a model that you can use to project a population by single age and sex probabilistically. Probabilistic population projections allow you to catch and quantify projection uncertainty. 
+The PPPM is a model that you can use to **project a population by single age and sex probabilistically**. Probabilistic population projections allow you to catch and quantify projection uncertainty. 
 
-In general, you need assumptions in mortality, fertility, and migration to project a population over a projection horizon of several years. Usually, the PPPM computes outcome density (for instance for the future total population size) via Monte-Carlo simulation though other computational modes can be chosen as well.  
+In general, you need assumptions in mortality, fertility, and migration to project a population over a projection horizon of several years. Usually, the PPPM computes outcome density (for instance for the future total population size) via **Monte-Carlo simulation** (though another computation mode is available too).  
+
+== Features ==
+
+* **Separate assumptions** in mortality, fertility, and migration for its subpopulations
+
+* Generate **multiple assumptions** in mortality, fertility, and migration for each subpopulation with any method you deem best
+
+* **Exclude implausible combinations of assumptions** in a projection trial via Settypes and Sets
+
+* Powerful output analysis and reporting
+
+* Open Source (Apache 2.0 License)
+
+See the [[Feature Overview]] for details.
 
 The PPPM has several distinctive features:
 
