@@ -34,7 +34,7 @@ If you want to set correlations among certain assumptions, you have to determine
 
 Screenshot Settypes
 
-In the pop-up dialog box //Create New Settype// you enter a name for the Settype and you drop the model parameters from the general list on the right to the Settype list on the left via the arrow buttons. Please note, that you can assign a certain model parameter to only one Settype.  
+In the pop-up dialog box //Create New Settype// you enter a name for the Settype and you transfer the model parameters from the general list on the right to the Settype list on the left via the arrow buttons. Please note, that you can assign a certain model parameter to only one Settype.  
 
 To ensure similar mortality assumptions in each projection trial, you also have to create //Sets// for the Settype Mortality. For instance, a first Set could contain assumptions with only lower mortality, whereas a second Set could contain assumptions with only higher mortality for all subpopulations. To create a Set for the Settype Mortality, you mark the Settype in the tree on the left and then you click on the button //New Set// on the right.  
 
