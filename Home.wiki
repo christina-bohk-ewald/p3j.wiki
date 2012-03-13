@@ -31,9 +31,6 @@ To start the software, execute {{{p3j.bat}}} if you are using MS Windows or {{{p
 See [[How to conduct a projection]] for a detailed walkthrough.
 
 
-<<toc>>
-
-
 == Further Information ==
 
 You can find further information about the PPPM and its implementation here:
