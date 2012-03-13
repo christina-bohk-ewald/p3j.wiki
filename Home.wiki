@@ -2,21 +2,19 @@
 
 The PPPM is a model that you can use to project a population by single age and sex probabilistically. Probabilistic population projections allow you to catch and quantify projection uncertainty. 
 
-In general, you need assumptions in mortality, fertility, and migration to project a population over a projection horizon of several years. Usually, the PPPM computes outcome density via Monte-Carlo simulation though other computational modes can be chosen as well.  
+In general, you need assumptions in mortality, fertility, and migration to project a population over a projection horizon of several years. Usually, the PPPM computes outcome density (for instance for the future total population size) via Monte-Carlo simulation though other computational modes can be chosen as well.  
 
 The PPPM has several distinctive features:
 
-(1) You can project a population with separate assumptions in mortality, fertility, and migration for its subpopulations, i.e. the natives, the immigrants, the emigrants, and their descendant generations by single age and sex. This allows you to account for demographic heterogeneity; for instance, if there is empirical evidence that immigrants (who actually cross the border) have lower mortality than the natives (in the target population) (due to a healthy-migrant effect), you can easily model this in a projection with the PPPM. Moreover, you can model a successive adaption between lower mortality of direct immigrants and higher mortality of natives over several descendant generations. 
+(1) You can project a population with separate assumptions in mortality, fertility, and migration for its subpopulations, i.e. the natives, the immigrants, the emigrants, and their descendant generations by single age and sex. This allows you to account for demographic heterogeneity; for instance, if there is empirical evidence that direct immigrants (who actually cross the border) have lower mortality than the natives in the target population (due to a healthy-migrant effect), you can easily model this in a projection with the PPPM. Moreover, you can model a successive adaption between lower mortality of direct immigrants and higher mortality of natives over several descendant generations. 
 
 (2) You can generate multiple assumptions in mortality, fertility, and migration for each subpopulation with any method you might seem best, and you can weigh these assumptions according to your expected likelihoods via subjective assignment of occurrence probabilities. This allows you to flexibly model your expectations regarding future development for all demographic components without restrictions like a formal (often normal) density. 
 
-(3) You can easily exclude implausible combinations of assumptions in a projection trial via Settypes and Sets. In a projection trial, one assumption in mortality, fertility, and migration is randomly chosen for each subpopulation. Regarding your expectations, there may be combinations of assumptions that are more or less likely, and there might be assumptions that are still plausible or even implausible. Implausible assumption combinations might deteriorate  projection outcome and you should exclude them. As your expectations regarding plausible combinations of assumptions might change, the PPPM offers a flexible mode via Settypes and Sets to model or organize them.     
+(3) You can easily exclude implausible combinations of assumptions in a projection trial via Settypes and Sets. In a projection trial, one assumption in mortality, fertility, and migration is randomly chosen for each subpopulation in order to compute future development for certain outcome like the total population size. Regarding your expectations, there may be combinations of assumptions that are more or less likely, and there might be assumptions that are still plausible or even implausible. Implausible assumption combinations might deteriorate  projection outcome and should therefore be excluded. As your expectations regarding plausible combinations of assumptions might change, the PPPM offers a flexible mode via Settypes and Sets to model or organize them (details follow below in the next section //How to conduct a projection with the PPPM or p3j//).     
 
-(5) projection outcome
+(5) You can project diverse outcome with the PPPM or p3j. For instance, you can project the total population as well as every subpopulation by single age and sex. Moreover, you can 
 
-(6) open source --- enhance scientific transperancy...and its application   
-
-In order to benefit from experience of scientific and practical users of population projections, we conduct the PPPM or p3j as open source project. We hope to initiate a lively dialogue about this theme, and to further refine the methodology and software together. 
+(6) In order to benefit from experience of scientific and practical users of population projections, we publish the PPPM or p3j as open source project. We hope to initiate a lively dialogue about this theme, and to further refine the methodology and software together. Moreover, motives like transparency, applicability move us toward this direction. 
 
 == [[How to conduct a projection with the PPPM or p3j]] ==
 
@@ -48,13 +46,14 @@ We plan to upload an example for a projection with the PPPM or p3j soon.
 
 You can find further information about the PPPM and its software, the p3j, here:
 
-(1) Christina Bohk (2012): Ein probabilistisches Bevölkerungsprognosemodell. Entwicklung und Anwendung für Deutschland, Ph.D. thesis, VS-Verlag, (forthcoming)
+(1) Christina Bohk (2012): //Ein probabilistisches Bevölkerungsprognosemodell. Entwicklung und Anwendung für Deutschland//, Ph.D. thesis, VS-Verlag, (forthcoming)
 
-(2) Christina Bohk, Roland Ewald and Adelinde M. Uhrmacher (2009): Probabilistic population projection with JAMES II, Proceedings of the Winter Simulation Conference
+(2) Christina Bohk, Roland Ewald and Adelinde M. Uhrmacher (2009): //Probabilistic population projection with JAMES II//, Proceedings of the Winter Simulation Conference
 
 (3) Homepage: http://www.wiwiuni-rostock.de/soziologie/demographie/mitarbeiter/wissenschaftliche-mitarbeiter/dr-christina-bohk/
 
-Below you can find the instructions to install the p3j, a prototype software of the PPPM for Java:
+In case that you employ the PPPM or p3j to conduct a population projection, please quote these
+literature sources above. 
 
 == [[Installation]] ==
 
