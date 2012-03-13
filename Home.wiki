@@ -66,4 +66,4 @@ Development Team:
 * <<user Christina_Bohk>>: project lead, concept, testing, programming
 * <<user roland_ewald>>: programming
 
-The P3J is based on the open-source modeling and simulation framework [[http://jamesii.org| JAMES II]], and uses many other free software packages. A full list can be found here: [[List of Used Software]].
+This tool is based on the open-source modeling and simulation framework [[http://jamesii.org| JAMES II]], and uses many other free software packages. A full list can be found here: [[List of Used Software]].
