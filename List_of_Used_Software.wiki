@@ -24,9 +24,10 @@ Hibernate relies on the following software packages, which we distribute as well
 * the [[http://cglib.sourceforge.net|code generator library]] (cglib), available under Apache 1.1 license
 * the [[http://asm.ow2.org|asm bytecode analysis and manipulation framework]], available under a BSD license
 
-To allow an easy installation of the software, we also re-distribute two [[http://www.oracle.com/technetwork/java/javase/jdbc|JDBC]] drivers that we tested to work with P3J:
+To allow an easy installation of the software, we also re-distribute two [[http://www.oracle.com/technetwork/java/javase/jdbc|JDBC]] drivers that we tested to work with the P3J:
+* the [[http://dev.mysql.com/downloads/connector/j|MySQL connector for Java]], available under a GPL license (see here for details: http://www.mysql.com/about/legal/licensing/foss-exception/, and libs/licenses/mysql_conn)
+* [[http://hsqldb.org|HyperSQL]], available under a custom open-source license
 
-	- the MySQL connector for Java (http://dev.mysql.com/downloads/connector/j/), distributed by Oracle and available under a GPL license (see here for details: http://www.mysql.com/about/legal/licensing/foss-exception/, and libs/licenses/mysql_conn)
-	- HSQLDB (http://hsqldb.org/), available under a custom open-source license (see libs/licenses/hsqldb) 
+The icons used are from the [[http://www.eclipse.org|Eclipse project]] and are licensed under the Eclipse Public License.
 
-The icons used are from the Eclipse project (http://www.eclipse.org/) and are licensed under the Eclipse Public License (http://www.eclipse.org/legal/epl-v10.html).
+More details can be found in the file {{{NOTICE.txt}}} in the {{{release_files}}} directory of the repository.
