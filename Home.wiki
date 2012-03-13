@@ -58,3 +58,14 @@ http://www.wiwiuni-rostock.de/soziologie/demographie/mitarbeiter/wissenschaftlic
 In case you use the PPPM or the P3J to conduct a population projection, please cite on of the references given above. 
 
 == Development ==
+
+Contributions to the project are always welcome. Please see [[How to contribute]] for details.
+
+== Acknowledgements ==
+
+Development Team:
+
+<<user Christina_Bohk>>: project lead, concept, testing, programming
+<<user Roland_Ewald>>: programming
+
+The P3J is based on the open-source modeling and simulation framework [[http://jamesii.org| JAMES II]], and uses many other free software packages. A full list can be found here: [[Software Used by P3J]].
