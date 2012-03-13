@@ -14,7 +14,7 @@ In general, you need assumptions in mortality, fertility, and migration to proje
 
 * Powerful **output analysis and reporting**
 
-* **Free to use and adapt**, as it is licensed under the [[http://www.apache.org/licenses/LICENSE-2.0.html|Apache 2.0 License]
+* **Free to use and adapt**, as it is licensed under the [[http://www.apache.org/licenses/LICENSE-2.0.html|Apache 2.0 License]]
 
 See the [[Feature Overview]] for details.
 
