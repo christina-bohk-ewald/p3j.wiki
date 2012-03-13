@@ -1,4 +1,4 @@
-== Welcome to the Probabilistic Population Projection Model (PPPM) for Java==
+== [[Welcome to the Probabilistic Population Projection Model (PPPM) for Java]] ==
 
 The PPPM is a model that you can use to project a population by single age and sex probabilistically. Probabilistic population projections allow you to catch and quantify projection uncertainty. In general, you need assumptions in mortality, fertility, and migration to project a population over a projection horizon of several years (or decades).
 
@@ -20,12 +20,13 @@ In order to benefit from experience of scientific and practical users of populat
 
 We plan to upload an example for a projection with the PPPM or p3j soon.  
 
+== [[Further Information]] ==
 
 You can find further information about the PPPM and its software, the p3j, here:
 
-(1) the Ph.D. thesis of Christina Bohk (that is forthcoming this year in the VS-Verlag)  
+(1) Christina Bohk (2012): Ein probabilistisches Bevölkerungsprognosemodell. Entwicklung und Anwendung für Deutschland, Ph.D. thesis, VS-Verlag, (forthcoming)
 
-(2) the paper: WSC 2009
+(2) Christina Bohk, Roland Ewald and Adelinde M. Uhrmacher (2009): Probabilistic population projection with JAMES II, Proceedings of the Winter Simulation Conference
 
 (3) Homepage: http://www.wiwiuni-rostock.de/soziologie/demographie/mitarbeiter/wissenschaftliche-mitarbeiter/dr-christina-bohk/
 
