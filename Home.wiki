@@ -61,11 +61,9 @@ In case you use the PPPM or the P3J to conduct a population projection, please c
 
 Contributions to the project are always welcome. Please see [[How to contribute]] for details.
 
-== Acknowledgements ==
-
 Development Team:
 
 <<user Christina_Bohk>>: project lead, concept, testing, programming
-<<user Roland_Ewald>>: programming
+<<user roland_ewald>>: programming
 
-The P3J is based on the open-source modeling and simulation framework [[http://jamesii.org| JAMES II]], and uses many other free software packages. A full list can be found here: [[Software Used by P3J]].
+The P3J is based on the open-source modeling and simulation framework [[http://jamesii.org| JAMES II]], and uses many other free software packages. A full list can be found here: [[List of Used Software]].
