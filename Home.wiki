@@ -20,7 +20,15 @@ In order to benefit from experience of scientific and practical users of populat
 
 == [[How to conduct a projection with the PPPM or p3j]] ==
 
-When you have successfully installed the p3j (please follow the instructions for installation below), you start the p3j with a double click on ..., and  have set  a new  
+When you have successfully installed the p3j (please follow the instructions for installation below), you start the p3j with a double click on ... .
+
+To set up a new projection, you click in the menu on //File/New projection//.
+
+Screenshot (1)
+
+In the pop-up dialog box //Define New Projection// you have to enter a name for the new projection (for identification in the database), and you have to determine the number of years for the projection horizon, the number of descendant generations you want to consider for the immigrants and emigrants, and the number of single age classes. For instance, if you want to project a population from age zero up to age 95+, you have a total of 96 single age classes.
+
+In a next step, you have to enter assumtions for mortality, fertility, and migration for each subpopulation. If you want to set correlations among certain assumptions, you have to determine respective //Settypes// first. A Settype comprises all model parameters       
 
 We plan to upload an example for a projection with the PPPM or p3j soon.  
 
