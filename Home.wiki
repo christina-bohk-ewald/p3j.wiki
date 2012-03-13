@@ -27,7 +27,7 @@ You can find further information about the PPPM and its software, the p3j, here:
 
 (2) the paper: WSC 2009
 
-(3) Homepage: 
+(3) Homepage: http://www.wiwiuni-rostock.de/soziologie/demographie/mitarbeiter/wissenschaftliche-mitarbeiter/dr-christina-bohk/
 
 Below you can find the instructions to install the p3j, a prototype software of the PPPM for Java:
 
