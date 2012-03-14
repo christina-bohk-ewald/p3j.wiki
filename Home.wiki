@@ -8,7 +8,7 @@ A brief note on terminology: the **PPPM** is the methodological projection model
 
 == Features ==
 
-* **Separate assumptions** in mortality, fertility, and migration for its subpopulations
+* **Separate assumptions** in mortality, fertility, and migration for subpopulations, i. e. for natives, immigrants, emigrants, and their descendant generations
 
 * Generate **multiple assumptions** in mortality, fertility, and migration for each subpopulation with any method you deem best
 
@@ -26,16 +26,17 @@ See the [[Feature Overview]] for details.
 
 Please make sure that you have [[http://java.com/en/download|Java 6 or higher]] installed.
 
-=== Optional Tools ===
-* You need [[http://www.r-project.org|R]] and [[http://www.latex-project.org|LaTeX]] for report generation (but not for results export, this also works without these tools)
-* For 'real' (large) population projections, we **strongly recommend** that you use [[http://mysql.com|MySQL]] (note that import/export of projections from/to different database formats is currently not supported - see [[Using MySQL]] for details)
-
 === Installation Steps ===
 
 The installation is fairly simple:
 
 # Download the latest release
 # Unzip the release
+
+=== Optional Tools ===
+* You need [[http://www.r-project.org|R]] and [[http://www.latex-project.org|LaTeX]] for report generation (but not for results export, this also works without these tools)
+* For 'real' (large) population projections, we **strongly recommend** that you use [[http://mysql.com|MySQL]] (note that import/export of projections from/to different database formats is currently not supported - see [[Using MySQL]] for details)
+
 
 == Usage ==
 
@@ -63,7 +64,7 @@ Contributions to the project are always welcome. Please see [[How to contribute]
 
 Development Team:
 
-* <<user Christina_Bohk>>: project lead, concept, testing, programming
-* <<user roland_ewald>>: programming
+* <<user Christina_Bohk>>: Project lead, Concept, Testing, Programming
+* <<user roland_ewald>>: Programming
 
 This tool is based on the open-source modeling and simulation framework [[http://jamesii.org| JAMES II]], and uses many other free software packages. A full list can be found here: [[List of Used Software]].
