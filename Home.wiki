@@ -26,16 +26,17 @@ See the [[Feature Overview]] for details.
 
 Please make sure that you have [[http://java.com/en/download|Java 6 or higher]] installed.
 
-=== Optional Tools ===
-* You need [[http://www.r-project.org|R]] and [[http://www.latex-project.org|LaTeX]] for report generation (but not for results export, this also works without these tools)
-* For 'real' (large) population projections, we **strongly recommend** that you use [[http://mysql.com|MySQL]] (note that import/export of projections from/to different database formats is currently not supported - see [[Using MySQL]] for details)
-
 === Installation Steps ===
 
 The installation is fairly simple:
 
 # Download the latest release
 # Unzip the release
+
+=== Optional Tools ===
+* You need [[http://www.r-project.org|R]] and [[http://www.latex-project.org|LaTeX]] for report generation (but not for results export, this also works without these tools)
+* For 'real' (large) population projections, we **strongly recommend** that you use [[http://mysql.com|MySQL]] (note that import/export of projections from/to different database formats is currently not supported - see [[Using MySQL]] for details)
+
 
 == Usage ==
 
