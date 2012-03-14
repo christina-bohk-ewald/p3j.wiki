@@ -2,7 +2,7 @@
 
 To set up a new projection, you click in the menu on //File/New projection//.
 
-{{images/screen_a_new_projection.png|Creating a new projection}}
+{{images/screen_a_new_projection.png|Creating a new Projection}}
 
 In the pop-up dialog box //Define New Projection// you have to enter a name for your new projection (for identification in the database), and you have to determine the number of years to be projected over the projection horizon, the number of descendant generations you want to consider for the immigrants and emigrants, and the number of single age classes. For instance, if you want to project a population from age zero to age 95+, you have a total of 96 single age classes.
 
@@ -22,7 +22,7 @@ In the pop-up dialog box //Create New Set// you enter a name for the Set and you
 
 To enter a single (mortality) assumption for a certain subpopulation you mark it in the tree on the left and then you click on the button //New Assignment//.
 
-Screenshot New Assignment
+{{images/screen_d_new_assignment.png|Creating a new Assignment}}
 
 In the dialog box //General Information// on the right you can enter a name for this new assignment as well as your expected occurrence probability. The only constraint here is that the occurrence probabilities of all assumptions of a certain model parameter (in a Set) have to sum to one. If they fail to do so, the p3j accommodates them proportionally. Besides, you can determine a standard deviation. If your standard deviation deviates from zero, your assumption is representative, meaning that your assumed values can be stochastically changed when the assumption is randomly chosen in a projection trial. The scale of the employed stochastic (normal) variation is proportionate to your standard deviation value.
 
@@ -32,7 +32,7 @@ To save all your information regarding a new assignment you have to finally clic
 
 When you have entered all assumptions you have to determine the number of trials to be conducted as well as the number of parallel threads to use for execution in the dialog box //Edit Execution Preferences// that pop-ups when you click on //File/Execution Preferences...// in the menu. You can also determine the computational mode, i. e. a Monte-Carlo simulation or a (quasi-)exhaustive mode, there.
 
-Screenshot Execution Preferences
+{{images/screen_e_exec_prefs.png|Execution Preferences}}
 
 Now you can start your population projection via a click on the button //Run//, identifiable through the white arrow on the green background, in the top left of the graphical user interface.  
 
