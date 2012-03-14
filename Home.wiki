@@ -30,7 +30,7 @@ Please make sure that you have [[http://java.com/en/download|Java 6 or higher]] 
 
 The installation is fairly simple:
 
-# Download the latest release
+# {{https://bitbucket.org/Christina_Bohk/p3j/downloads|Download}} the latest release
 # Unzip the release
 
 === Optional Tools ===
