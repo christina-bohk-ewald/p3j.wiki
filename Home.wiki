@@ -8,7 +8,7 @@ A brief note on terminology: the **PPPM** is the methodological projection model
 
 == Features ==
 
-* **Separate assumptions** in mortality, fertility, and migration for its subpopulations
+* **Separate assumptions** in mortality, fertility, and migration for subpopulations, i. e. for natives, immigrants, emigrants, and their descendant generations
 
 * Generate **multiple assumptions** in mortality, fertility, and migration for each subpopulation with any method you deem best
 
