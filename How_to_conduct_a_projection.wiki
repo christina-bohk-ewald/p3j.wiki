@@ -2,7 +2,7 @@
 
 To set up a new projection, you click in the menu on //File/New projection//.
 
-Screenshot New projection
+{{images/screen_a_new_projection.png|Creating a new projection}}
 
 In the pop-up dialog box //Define New Projection// you have to enter a name for your new projection (for identification in the database), and you have to determine the number of years to be projected over the projection horizon, the number of descendant generations you want to consider for the immigrants and emigrants, and the number of single age classes. For instance, if you want to project a population from age zero to age 95+, you have a total of 96 single age classes.
 
