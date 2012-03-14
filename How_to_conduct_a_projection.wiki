@@ -10,13 +10,13 @@ In a next step, you change to the index page //Projection// on the left, where y
 
 If you want to set correlations among certain assumptions, you have to determine accordant //Settypes// first. A Settype comprises model parameters for whom you expect plausible combinations (in a projection trial). For instance, if you expect similar mortality over all subpopulations, then you should create a Settype Mortality that comprises all mortality model parameters, i. e. //survivors at age x// and //survival probability in the open-end age class// for each subpopulation. You can create a Settype via a click on the button //New Settype// on the right.      
 
-Screenshot Settypes
+{{images/screen_b_new_settype.png|Creating a new Settype}}
 
 In the pop-up dialog box //Create New Settype// you enter a name for the Settype and you transfer the model parameters from the general list on the right to the Settype list on the left via the arrow buttons. Please note, that you can assign a certain model parameter to only one Settype.  
 
 To ensure similar mortality assumptions in each projection trial, you also have to create //Sets// for the Settype Mortality. For instance, a first Set could contain assumptions with only lower mortality, whereas a second Set could contain assumptions with only higher mortality for all subpopulations. To create a Set for the Settype Mortality, you mark the Settype in the tree on the left and then you click on the button //New Set// on the right.  
 
-Screenshot Sets
+{{images/screen_c_new_set.png|Creating a new Set}}
 
 In the pop-up dialog box //Create New Set// you enter a name for the Set and you have to assign an occurrence probability to this Set. For instance, if you expect that the first Set with only lower mortality is more likely than the second Set with only higher mortality, you can assign a higher occurrence probability to the first Set. The only constraint here is that the occurrence probabilities of all Sets of a certain Settype have to sum to one. If they fail to do so, the p3j accommodates them proportionally.
 
