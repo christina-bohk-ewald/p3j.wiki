@@ -39,7 +39,7 @@ Now you can start your population projection via a click on the button //Run//, 
 When all projection trials have been computed, you can change to the index page //Results//.
 Here you can find all results ordered by trial number.
 
-Screenshot Results
+{{images/screen_f_results.png|Results}}
 
 To store fundamental results in a folder on your computer, you have to mark //Overall Results// in the tree on the left and you have to click on the button //Export Data// on the right. This folder will contain basic output quantities like the year-end and the year-mid population counts by single age for each subpopulation in a //comma separated value// file, in subfolders ordered by projection trial number.     
  
