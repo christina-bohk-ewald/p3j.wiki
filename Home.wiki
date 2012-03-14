@@ -63,7 +63,7 @@ Contributions to the project are always welcome. Please see [[How to contribute]
 
 Development Team:
 
-* <<user Christina_Bohk>>: project lead, concept, testing, programming
-* <<user roland_ewald>>: programming
+* <<user Christina_Bohk>>: Project lead, Concept, Testing, Programming
+* <<user roland_ewald>>: Programming
 
 This tool is based on the open-source modeling and simulation framework [[http://jamesii.org| JAMES II]], and uses many other free software packages. A full list can be found here: [[List of Used Software]].
