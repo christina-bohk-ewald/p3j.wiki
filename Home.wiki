@@ -1,7 +1,8 @@
 = Welcome to the Probabilistic Population Projection Model (PPPM) for Java =
 
-<<float right>>{{images/screen_overview.png|Screenshot}}<</float>>
-
+<<float right>>
+{{images/screen_overview.png|Screenshot}}
+<</float>>
 The PPPM is a model that you can use to **project a population by single age and sex probabilistically**. Probabilistic population projections allow you to catch and quantify projection uncertainty. 
 
 In general, you need assumptions in mortality, fertility, and migration to project a population over a projection horizon of several years. Usually, the PPPM computes outcome density (for instance for the future total population size) via **Monte-Carlo simulation** (though another computation mode is available too).  
