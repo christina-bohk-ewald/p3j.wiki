@@ -52,7 +52,7 @@ See [[How to conduct a projection]] for a detailed walkthrough.
 
 You can find further information about the PPPM and its implementation here:
 
-# Christina Bohk (2012): //Ein probabilistisches Bevölkerungsprognosemodell. Entwicklung und Anwendung für Deutschland//, Ph.D. thesis, VS-Verlag, (forthcoming)
+# Christina Bohk (2012): //Ein probabilistisches Bevölkerungsprognosemodell. Entwicklung und Anwendung für Deutschland//, Ph.D. thesis, VS Verlag für Sozialwissenschaften, (accessible here: http://www.springer-vs.de/Buch/978-3-531-19266-6/Ein-probabilistisches-Bevoelkerungsprognosemodell.html)
 # Christina Bohk, Roland Ewald and Adelinde M. Uhrmacher (2009): //Probabilistic population projection with JAMES II//, Proceedings of the Winter Simulation Conference (freely accesible here: http://www.informs-sim.org/wsc09papers/193.pdf)
 
 For more information, just contact <<user Christina_Bohk>>: 
