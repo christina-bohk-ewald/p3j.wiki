@@ -6,7 +6,7 @@ Do the following steps to use the P3J with MySQL:
 
 # Download and install the latest stable [[http://mysql.com|MySQL server]].
 # Create a data base schema for the P3J, e.g. {{{pppm_db}}}.
-# Rename {{{conf/hibernate.cfg.xml}}} to {{{conf/old_hibernate.cfg.xml}}} - this file should be kept for reference but will not be used any longer.
+# Rename {{{conf/hibernate.cfg.xml}}} to {{{conf/old_hibernate.cfg.xml}}} - this file should be kept for reference but will not be used any longer. If you want to switch back and forth between different setups, you may also skip this and the next step and give the path to the hibernate configuration file you want to use as a command line argument.
 # Rename {{{conf/mysql_hibernate.cfg.xml}}} to {{{conf/hibernate.cfg.xml}}}. This file will now be used to set the basic [[http://hibernate.org|Hibernate]] properties (instead of the old file you just renamed).
 # Start the P3J and go to //File / Preferences ...//
 # Enter the URL of the database, with the scheme {{{jdbc:mysql}}}. For example, if the database is called {{{pppm_db}}} and the server is installed on your local machine, set the URL to {{{jdbc:mysql://localhost/pppm_db}}}.
