@@ -1,11 +1,15 @@
 = Release Notes =
 
-# == Version 0.9.6 ==
+== Version 0.9.6 ==
+
+* Projections can now be stored and loaded (<<issue 4>>)
 
 * Moved on to Java 7
 
-* Various bugfixes ()
+* Fixed execution when using default storage settings (<<issue 6>>)
 
-# == Version 0.9.5 ==
+* Fixed UI updates during projection removal (<<issue 5>>)
+
+== Version 0.9.5 ==
 
 * Initial release
