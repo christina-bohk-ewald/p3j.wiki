@@ -1,0 +1,11 @@
+= Release Notes =
+
+# == Version 0.9.6 ==
+
+* Moved on to Java 7
+
+* Various bugfixes ()
+
+# == Version 0.9.5 ==
+
+* Initial release
