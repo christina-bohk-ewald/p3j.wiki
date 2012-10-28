@@ -37,7 +37,7 @@ The installation is fairly simple:
 
 === Optional Tools ===
 * You need [[http://www.r-project.org|R]] and [[http://www.latex-project.org|LaTeX]] for report generation (but not for results export, this also works without these tools)
-* For 'real' (large) population projections, we **strongly recommend** that you use [[http://mysql.com|MySQL]] (note that import/export of projections from/to different database formats is currently not supported - see [[Using MySQL]] for details)
+* For 'real' (large) population projections, we **strongly recommend** that you use [[http://mysql.com|MySQL]] (see [[Using MySQL]] for details)
 
 
 == Usage ==
