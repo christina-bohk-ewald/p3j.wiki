@@ -56,7 +56,7 @@ You can find further information about the PPPM and its implementation here:
 
 For more information, just contact <<user Christina_Bohk>>: 
 
-http://www.wiwiuni-rostock.de/soziologie/demographie/mitarbeiter/wissenschaftliche-mitarbeiter/dr-christina-bohk/
+http://www.wiwi.uni-rostock.de/soziologie/demographie/bohk/
 
 In case you use the PPPM or the P3J to conduct a population projection, please cite one of the references given above. 
 
