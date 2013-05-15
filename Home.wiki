@@ -70,3 +70,9 @@ Development Team:
 * <<user roland_ewald>>: Programming
 
 This tool is based on the open-source modeling and simulation framework [[http://jamesii.org| JAMES II]], and uses many other free software packages. A full list can be found here: [[List_of_Used_Software|List of Used Software]].
+
+== Acknowledgements ==
+
+The [[http://erc.europa.eu|European Research Council]] has provided financial support under the European Community's [[http://ec.europa.eu/research/fp7|Seventh Framework Programme]] (FP7/2007-2013) / ERC grant agreement no. 263744.
+
+|[[http://erc.europa.eu|{{images/erc_banner-horizontal.jpg|European Research Council}}]]|[[http://www.uni-rostock.de|{{images/unirostock-logo.png|University of Rostock}}]]|
