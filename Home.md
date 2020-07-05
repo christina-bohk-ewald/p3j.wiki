@@ -2,6 +2,8 @@
 
 The PPPM is a model that you can use to **project a population by single age and sex probabilistically**. Probabilistic population projections allow you to catch and quantify projection uncertainty. 
 
+![Screenshot](images/screen_overview.png)
+
 In general, you need assumptions in mortality, fertility, and migration to project a population over a projection horizon of several years. Usually, the PPPM computes outcome density (for instance for the future total population size) via **Monte-Carlo simulation** (though another computation mode is available too).
 
 A brief note on terminology: the **PPPM** is the methodological projection model, and the **P3J** is the software prototype that implements it.
@@ -64,6 +66,7 @@ This tool is based on the open-source modeling and simulation framework [JAMES I
 
 ## Acknowledgements
 
-The [European Research Council](http://erc.europa.eu) has provided financial support under the European Community's [Seventh Framework Programme](http://ec.europa.eu/research/fp7) (FP7/2007-2013) / ERC grant agreement no. 263744.
+The [European Research Council](https://erc.europa.eu) has provided financial support under the European Community's [Seventh Framework Programme](https://ec.europa.eu/research/fp7) (FP7/2007-2013) / ERC grant agreement no. 263744.
 
-| https://erc.europa.eu | https://www.uni-rostock.de |
+[[[images/erc_banner-horizontal.jpg]]](https://erc.europa.eu)
+[[[images/unirostock-logo.png]]](https://www.uni-rostock.de)
