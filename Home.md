@@ -28,7 +28,7 @@ Please make sure that you have [Java 7 (Update 7 or higher)](https://java.com/en
 
 The installation is fairly simple:
 
-1.  [Download](https://github.com/christina-bohk-ewald/p3j/releases) the latest release (check the [Release Notes](Release-Notes) to find out about new features)
+1.  [Download](https://github.com/christina-bohk-ewald/p3j/releases) the latest release (check the [Release Notes](https://github.com/christina-bohk-ewald/p3j/releases) to find out about new features)
 2.  Unzip the release
 
 ### Optional Tools
