@@ -16,7 +16,7 @@ A brief note on terminology: the **PPPM** is the methodological projection model
   - Powerful **output analysis and reporting**
   - **Free to use and adapt**, as it is licensed under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html)
 
-See the [Feature Overview](Feature%20Overview) for details.
+See the [Feature Overview](Feature-Overview) for details.
 
 ## Installation
 
