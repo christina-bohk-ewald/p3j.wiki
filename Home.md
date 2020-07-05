@@ -1,78 +1,69 @@
-= Welcome to the Probabilistic Population Projection Model (PPPM) for Java =
+# Welcome to the Probabilistic Population Projection Model (PPPM) for Java
 
 The PPPM is a model that you can use to **project a population by single age and sex probabilistically**. Probabilistic population projections allow you to catch and quantify projection uncertainty. 
 
-{{images/screen_overview.png|Screenshot}}
-
-In general, you need assumptions in mortality, fertility, and migration to project a population over a projection horizon of several years. Usually, the PPPM computes outcome density (for instance for the future total population size) via **Monte-Carlo simulation** (though another computation mode is available too).  
+In general, you need assumptions in mortality, fertility, and migration to project a population over a projection horizon of several years. Usually, the PPPM computes outcome density (for instance for the future total population size) via **Monte-Carlo simulation** (though another computation mode is available too).
 
 A brief note on terminology: the **PPPM** is the methodological projection model, and the **P3J** is the software prototype that implements it.
 
-== Features ==
+## Features
 
-* **Separate assumptions** in mortality, fertility, and migration for subpopulations, i. e. for natives, immigrants, emigrants, and their descendant generations
+  - **Separate assumptions** in mortality, fertility, and migration for subpopulations, i. e. for natives, immigrants, emigrants, and their descendant generations
+  - Generate **multiple assumptions** in mortality, fertility, and migration for each subpopulation with any method you deem best
+  - **Exclude implausible combinations of assumptions** in a projection trial via Settypes and Sets
+  - Powerful **output analysis and reporting**
+  - **Free to use and adapt**, as it is licensed under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html)
 
-* Generate **multiple assumptions** in mortality, fertility, and migration for each subpopulation with any method you deem best
+See the [Feature Overview](Feature_Overview) for details.
 
-* **Exclude implausible combinations of assumptions** in a projection trial via Settypes and Sets
+## Installation
 
-* Powerful **output analysis and reporting**
+### Requirements
 
-* **Free to use and adapt**, as it is licensed under the [[http://www.apache.org/licenses/LICENSE-2.0.html|Apache 2.0 License]]
+Please make sure that you have [Java 7 (Update 7 or higher)](http://java.com/en/download) installed.
 
-See the [[Feature_Overview|Feature Overview]] for details.
-
-== Installation ==
-
-=== Requirements ===
-
-Please make sure that you have [[http://java.com/en/download|Java 7 (Update 7 or higher)]] installed.
-
-=== Installation Steps ===
+### Installation Steps
 
 The installation is fairly simple:
 
-# [[https://bitbucket.org/Christina_Bohk/p3j/downloads|Download]] the latest release (check the [[Release_Notes|Release Notes]] to find out about new features)
-# Unzip the release
+1.  [Download](https://github.com/christina-bohk-ewald/p3j/releases) the latest release (check the [Release Notes](Release_Notes) to find out about new features)
+2.  Unzip the release
 
-=== Optional Tools ===
-* You need [[http://www.r-project.org|R]] and [[http://www.latex-project.org|LaTeX]] for report generation (but not for results export, this also works without these tools)
-* For 'real' (large) population projections, we **strongly recommend** that you use [[http://mysql.com|MySQL]] (see [[Using_MySQL| Using MySQL]] for details)
+### Optional Tools
 
+  - You need [R](http://www.r-project.org) and  [LaTeX](http://www.latex-project.org) for report generation (but not for results export, this also works without these tools)
+  - For 'real' (large) population projections, we **strongly recommend** that you use [MySQL](http://mysql.com) (see [ Using MySQL](Using_MySQL) for details)
 
-== Usage ==
+## Usage
 
-To start the software, execute {{{p3j.bat}}} if you are using MS Windows or {{{p3j.sh}}} if you are using Linux.
+To start the software, execute  if you are using MS Windows or  if you are using Linux.
 
-See [[How_to_conduct_a_projection|How to conduct a projection]] for a detailed walkthrough.
+See [How to conduct a projection](How_to_conduct_a_projection) for a detailed walkthrough.
 
-
-== Further Information ==
+## Further Information
 
 You can find further information about the PPPM and its implementation here:
 
-# Christina Bohk (2012): //Ein probabilistisches Bevölkerungsprognosemodell. Entwicklung und Anwendung für Deutschland//, Ph.D. thesis, VS Verlag für Sozialwissenschaften, (accessible here: http://www.springer-vs.de/Buch/978-3-531-19266-6/Ein-probabilistisches-Bevoelkerungsprognosemodell.html)
-# Christina Bohk, Roland Ewald and Adelinde M. Uhrmacher (2009): //Probabilistic population projection with JAMES II//, Proceedings of the Winter Simulation Conference (freely accesible here: http://www.informs-sim.org/wsc09papers/193.pdf)
+1.  Christina Bohk (2012): _Ein probabilistisches Bevölkerungsprognosemodell. Entwicklung und Anwendung für Deutschland_, Ph.D. thesis, VS Verlag für Sozialwissenschaften, (accessible here: http://www.springer-vs.de/Buch/978-3-531-19266-6/Ein-probabilistisches-Bevoelkerungsprognosemodell.html)
+2.  Christina Bohk, Roland Ewald and Adelinde M. Uhrmacher (2009): _Probabilistic population projection with JAMES II_, Proceedings of the Winter Simulation Conference (freely accesible here: https://www.informs-sim.org/wsc09papers/193.pdf)
 
-For more information, just contact <<user Christina_Bohk>>: 
+For more information, just contact [**@christina-bohk-ewald**](https://github.com/christina-bohk-ewald): https://researchportal.helsinki.fi/en/persons/christina-bohk-ewald
 
-http://www.wiwi.uni-rostock.de/soziologie/demographie/bohk/
+In case you use the PPPM or the P3J to conduct a population projection, please cite one of the references given above.
 
-In case you use the PPPM or the P3J to conduct a population projection, please cite one of the references given above. 
+## Development
 
-== Development ==
-
-Contributions to the project are always welcome. Please see [[How_to_contribute|How to contribute]] for details.
+Contributions to the project are always welcome. Please see [How to contribute](How_to_contribute) for details.
 
 Development Team:
 
-* <<user Christina_Bohk>>: Project lead, Concept, Testing, Programming
-* <<user roland_ewald>>: Programming
+  - [**@christina-bohk-ewald**](https://github.com/christina-bohk-ewald): Project lead, Concept, Testing, Programming
+  - [**@roland-ewald**](https://github.com/roland-ewald): Programming
 
-This tool is based on the open-source modeling and simulation framework [[http://jamesii.org| JAMES II]], and uses many other free software packages. A full list can be found here: [[List_of_Used_Software|List of Used Software]].
+This tool is based on the open-source modeling and simulation framework [JAMES II](http://jamesii.org), and uses many other free software packages. A full list can be found here: [List of Used Software](List_of_Used_Software).
 
-== Acknowledgements ==
+## Acknowledgements
 
-The [[http://erc.europa.eu|European Research Council]] has provided financial support under the European Community's [[http://ec.europa.eu/research/fp7|Seventh Framework Programme]] (FP7/2007-2013) / ERC grant agreement no. 263744.
+The [European Research Council](http://erc.europa.eu) has provided financial support under the European Community's [Seventh Framework Programme](http://ec.europa.eu/research/fp7) (FP7/2007-2013) / ERC grant agreement no. 263744.
 
-|[[http://erc.europa.eu|{{images/erc_banner-horizontal.jpg|European Research Council}}]]|[[http://www.uni-rostock.de|{{images/unirostock-logo.png|University of Rostock}}]]|
+|[](http://erc.europa.eu)|[](http://www.uni-rostock.de)|
