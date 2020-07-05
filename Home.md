@@ -14,7 +14,7 @@ A brief note on terminology: the **PPPM** is the methodological projection model
   - Generate **multiple assumptions** in mortality, fertility, and migration for each subpopulation with any method you deem best
   - **Exclude implausible combinations of assumptions** in a projection trial via Settypes and Sets
   - Powerful **output analysis and reporting**
-  - **Free to use and adapt**, as it is licensed under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html)
+  - **Free to use and adapt**, as it is licensed under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0.html)
 
 See the [Feature Overview](Feature-Overview) for details.
 
@@ -22,25 +22,25 @@ See the [Feature Overview](Feature-Overview) for details.
 
 ### Requirements
 
-Please make sure that you have [Java 7 (Update 7 or higher)](http://java.com/en/download) installed.
+Please make sure that you have [Java 7 (Update 7 or higher)](https://java.com/en/download) installed.
 
 ### Installation Steps
 
 The installation is fairly simple:
 
-1.  [Download](https://github.com/christina-bohk-ewald/p3j/releases) the latest release (check the [Release Notes](Release_Notes) to find out about new features)
+1.  [Download](https://github.com/christina-bohk-ewald/p3j/releases) the latest release (check the [Release Notes](Release-Notes) to find out about new features)
 2.  Unzip the release
 
 ### Optional Tools
 
-  - You need [R](http://www.r-project.org) and  [LaTeX](http://www.latex-project.org) for report generation (but not for results export, this also works without these tools)
-  - For 'real' (large) population projections, we **strongly recommend** that you use [MySQL](http://mysql.com) (see [ Using MySQL](Using_MySQL) for details)
+  - You need [R](https://www.r-project.org) and  [LaTeX](https://www.latex-project.org) for report generation (but not for results export, this also works without these tools)
+  - For 'real' (large) population projections, we **strongly recommend** that you use [MySQL](https://mysql.com) (see [ Using MySQL](Using-MySQL) for details)
 
 ## Usage
 
 To start the software, execute  if you are using MS Windows or  if you are using Linux.
 
-See [How to conduct a projection](How_to_conduct_a_projection) for a detailed walkthrough.
+See [How to conduct a projection](How-to-conduct-a-projection) for a detailed walkthrough.
 
 ## Further Information
 
@@ -55,14 +55,14 @@ In case you use the PPPM or the P3J to conduct a population projection, please c
 
 ## Development
 
-Contributions to the project are always welcome. Please see [How to contribute](How_to_contribute) for details.
+Contributions to the project are always welcome. Please see [How to contribute](How-to-contribute) for details.
 
 Development Team:
 
   - [**@christina-bohk-ewald**](https://github.com/christina-bohk-ewald): Project lead, Concept, Testing, Programming
   - [**@roland-ewald**](https://github.com/roland-ewald): Programming
 
-This tool is based on the open-source modeling and simulation framework [JAMES II](http://jamesii.org), and uses many other free software packages. A full list can be found here: [List of Used Software](List_of_Used_Software).
+This tool is based on the open-source modeling and simulation framework [JAMES II](http://jamesii.org), and uses many other free software packages. A full list can be found here: [List of Used Software](List-of-Used-Software).
 
 ## Acknowledgements
 
