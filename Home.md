@@ -66,4 +66,4 @@ This tool is based on the open-source modeling and simulation framework [JAMES I
 
 The [European Research Council](http://erc.europa.eu) has provided financial support under the European Community's [Seventh Framework Programme](http://ec.europa.eu/research/fp7) (FP7/2007-2013) / ERC grant agreement no. 263744.
 
-| http://erc.europa.eu | http://www.uni-rostock.de |
+| https://erc.europa.eu | https://www.uni-rostock.de |
